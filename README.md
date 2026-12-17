@@ -56,7 +56,7 @@ snapcraft pack
 ## Support
 
 - **Installation or snap issues:** [open a packaging issue](https://github.com/sidalit/tokei-snap/issues).
-- **Application bugs:** [report them upstream](https://github.com/XAMPPRocky/tokei/issues).
+- **Application bugs:** [report them upstream](https://github.com/XAMPPRocky/tokei/discussions).
 
 ## License
 
