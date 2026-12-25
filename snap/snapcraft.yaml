@@ -8,18 +8,17 @@ description: |
   grouped by language. It respects .gitignore and .tokeignore files and can
   print JSON, YAML or CBOR for other tools.
 
-  **Examples**
+  **Getting started**
+
+  Run it on a project folder:
 
      tokei ./my-project
      tokei ./my-project --files --sort code
      tokei ./my-project --output json
 
-  **File access**
+  **Access**
 
-  Tokei can count projects in your home directory. To also count projects on
-  USB drives and other removable media (/media, /mnt), run:
-
-     sudo snap connect tokei:removable-media
+  Tokei can count projects in your home directory.
 license: MIT OR Apache-2.0
 grade: stable
 confinement: strict
